@@ -58,7 +58,7 @@
 
 \title{\textbf{Unitary and Multiplicative Finite Free Information Theory:\\[0.25em]
 \large Heat Semigroups, Calogero--Moser Fisher Information, Schur--Cohn Superadditivity,\\[0.15em]
-and Exact Unitary Stam \& Cram\'er--Rao Inequalities}}
+Cram\'er--Rao Bounds, and Unitary Stam for $n\in\{2,3,4\}$}}
 
 \author{Lluis Eriksson\\
 \small Independent Researcher, \"Ostersund, Sweden\\
@@ -73,13 +73,13 @@ and Exact Unitary Stam \& Cram\'er--Rao Inequalities}}
 We extend the finite free information theory recently introduced for additive convolution $\boxp$ on real-rooted polynomials by Garza-Vargas, Srivastava, and Stier (2026) to the compact unitary group setting of $S^1$-rooted polynomials $\PT$ under Szeg\H{o}--unitary convolution $\boxt$, and to the positively supported real-rooted setting $\PP$ under multiplicative finite free convolution $\boxm$. We establish six main results:
 \begin{enumerate}[leftmargin=1.5em,itemsep=0.2em]
   \item \textbf{Exact Heat Semigroups, Calogero--Sutherland Flows, and De Bruijn Identities (all $n \ge 2$):} The unitary and multiplicative heat kernels $h_t^{\T}(z)=\sum_{k=0}^n (-1)^k\binom{n}{k}e^{-\frac{t}{2}k(n-k)}z^{n-k}\in\PT$ and $h_t^+(x)=\sum_{k=0}^n (-1)^k\binom{n}{k}e^{+\frac{t}{2}k(n-k)}x^{n-k}\in\PP$ govern deterministic Calogero--Sutherland root flows $\dot{\theta}_j=\Scot_j(\theta)$ and $\dot{y}_j=\Scoth_j(y)$ satisfying exact De Bruijn identities $\frac{d}{dt}\chiT(p_t)=\PhiT(p_t)$ and $\frac{d}{dt}\chiM(p_t)=\Phi_n^{\coth}(p_t)=\PsiM(p_t)+\frac{n(n^2-1)}{12}$, with closed-form Calogero--Moser Fisher informations $\PhiT(p)=\frac{1}{2}\sum_{i<j}\csc^2\frac{\theta_i-\theta_j}{2}-\frac{n(n^2-1)}{12}\ge 0$ and $\PsiM(p)=2\sum_{i<j}\frac{\lambda_i\lambda_j}{(\lambda_i-\lambda_j)^2}>0$.
-  \item \textbf{Score--Jacobian Intertwining and Universal Monotonicity (all $n \ge 2$):} The root-map Jacobians $J_\theta,J_\phi$ (on $\PT$) and $J_y,J_z$ (on $\PP$) are strictly positive, doubly stochastic, and satisfy $\Scot(\psi)=J_\theta\Scot(\theta)=J_\phi\Scot(\phi)$ and $\Scoth(w)=J_y\Scoth(y)=J_z\Scoth(z)$. Consequently, $\PhiT(p\boxt q)\le\min(\PhiT(p),\PhiT(q))$, $\PsiM(p\boxm q)\le\min(\PsiM(p),\PsiM(q))$, and $\chiT(p\boxt q)\ge\max(\chiT(p),\chiT(q))$ hold for every $n\ge 2$.
+  \item \textbf{Score--Jacobian Intertwining and Universal Monotonicity (all $n \ge 2$):} The root-map Jacobians $J_\theta,J_\phi$ (on $\PT$) and $J_y,J_z$ (on $\PP$) are entrywise nonnegative and doubly stochastic (proved via Szeg\H{o}'s composition theorem on $\overline{\D}$ and $\overline{\Hp}$), and satisfy $\Scot(\psi)=J_\theta\Scot(\theta)=J_\phi\Scot(\phi)$ and $\Scoth(w)=J_y\Scoth(y)=J_z\Scoth(z)$. Consequently, $\PhiT(p\boxt q)\le\min(\PhiT(p),\PhiT(q))$, $\PsiM(p\boxm q)\le\min(\PsiM(p),\PsiM(q))$, and $\chiT(p\boxt q)\ge\max(\chiT(p),\chiT(q))$ hold for every $n\ge 2$, which in turn implies root simplicity of $p\boxt q$ and $p\boxm q$ on $\PTs\times\PTs$ and $\PPs\times\PPs$.
   \item \textbf{Sharp Unitary and Multiplicative Finite Free Cram\'er--Rao Inequalities (all $n \ge 2$):} $\PhiT(p)\ge \frac{n(n-1)^2}{4}\frac{|a_1(p)|^2}{1-|a_1(p)|^2}$ on $\PT$ (sharp on all of $\mathcal{P}_2^{\T}$ and asymptotically sharp as $|a_1|\to 1$ for every $n\ge 2$) and $\Phi_n^{\coth}(p)\ge \frac{n(n-1)^2}{4}\frac{\bar{\lambda}^2}{\Var(\lambda)}$ on $\PP$.
-  \item \textbf{Schur--Cohn--B\'ezoutian Bridge Theorem \& Unconditional Unitary Stam for $n\in\{2,3,4\}$:} The Vandermonde--B\'ezout covariance matrix satisfies $K_p:=C_u P C_u^*=n\,B(p'/n)\succeq 0$, where $B(p'/n)$ is the $(n-1)\times(n-1)$ Schur--Cohn matrix of $p'/n$, and Jacobian contraction $P(J_\theta J_\theta^\top+J_\phi J_\phi^\top)P\preceq P$ is equivalent to Schur--Cohn superadditivity $\Delta_n(p,q):=B((p\boxt q)'/n)-D_b B(p'/n)D_b^*-D_a B(q'/n)D_a^*\succeq 0$. Via the Schur Product Theorem, a universal rank-2 positive semidefinite kernel $U_n\succeq 0$ ($n\ge 3$) whose residual $R_n=\Delta_K-U_n\circ K_p\circ K_q$ annihilates the entire boundary $\{1,n-1\}$ for all $n\ge 3$, and an exact degree-4 unit-circle sum-of-squares identity $1-4|a_1|^2+3|a_2|^2=\frac{1}{24}\sum_{\text{3 pairings}}|(u_i-u_j)(u_k-u_l)|^2$, we prove $\Delta_n\succeq 0$---and therefore the \emph{Unitary Finite Free Stam Inequality} $\PhiT(p\boxt q)^{-1}\ge \PhiT(p)^{-1}+\PhiT(q)^{-1}$---unconditionally for $n\in\{2,3,4\}$.
-  \item \textbf{Curvature Trichotomy and Universal Breakdown of Jacobian Contraction on $\PP$ (all $n \ge 2$):} For \emph{every} $n\ge 2$ and \emph{every} non-degenerate pair $(p,q)\in\PP\times\PP$, the centered-root vector $v=w-\bar{w}\mathbf{1}\in\mathbf{1}^\perp$ satisfies $\|v\|_2^2-\|J_y^\top v\|_2^2-\|J_z^\top v\|_2^2=-n(n-1)(a_1^2-a_2)(b_1^2-b_2)<0$, proving $\lambda_{\max}(P(J_y J_y^\top+J_z J_z^\top)P)>1$ universally on $\PP$ (contrasting with $+n(1-|a_1|^2)(1-|b_1|^2)>0$ on $\PT$ and $0$ on $\PR$). Nonetheless, $\Psi_2^{\boxtimes}$ obeys an exact super-additive Stam identity at $n=2$ and passes 50-digit adversarial falsification for $n\in\{3,4,5\}$.
-  \item \textbf{Exact Cayley Real-Stability (all $n\ge 2$):} By Szeg\H{o}'s Composition Theorem, the $(2n+1)$-variable Cayley lift of $\boxt$ is real-stable on $\Hp^{2n+1}$.
+  \item \textbf{Schur--Cohn--B\'ezoutian Bridge Theorem \& Unconditional Unitary Stam for $n\in\{2,3,4\}$:} The Vandermonde--B\'ezout covariance matrix $K_p:=C_u P C_u^*\succeq 0$ coincides identically with $n\,B(p'/n)$ (the $(n-1)\times(n-1)$ Schur--Cohn matrix of $p'/n$), and Jacobian contraction $P(J_\theta J_\theta^\top+J_\phi J_\phi^\top)P\preceq P$ is equivalent to Schur--Cohn superadditivity $\Delta_n(p,q):=B((p\boxt q)'/n)-D_b B(p'/n)D_b^*-D_a B(q'/n)D_a^*\succeq 0$. Via the Schur Product Theorem, a universal rank-2 positive semidefinite kernel $U_n\succeq 0$ ($n\ge 3$) whose residual $R_n=\Delta_K-U_n\circ K_p\circ K_q$ annihilates the entire boundary $\{1,n-1\}$ for all $n\ge 3$, and an exact degree-4 unit-circle sum-of-squares identity $1-4|a_1|^2+3|a_2|^2=\frac{1}{24}\sum_{\text{3 pairings}}|(u_i-u_j)(u_k-u_l)|^2$, we prove $\Delta_n\succeq 0$---and therefore the \emph{Unitary Finite Free Stam Inequality} $\PhiT(p\boxt q)^{-1}\ge \PhiT(p)^{-1}+\PhiT(q)^{-1}$---unconditionally for $n\in\{2,3,4\}$.
+  \item \textbf{Curvature Trichotomy and Universal Breakdown of Jacobian Contraction on $\PP$ (all $n \ge 2$):} For \emph{every} $n\ge 2$ and \emph{every} non-degenerate pair $(p,q)\in\PP\times\PP$, the centered-root vector $v=w-\bar{w}\mathbf{1}\in\mathbf{1}^\perp$ satisfies $\|v\|_2^2-\|J_y^\top v\|_2^2-\|J_z^\top v\|_2^2=-n(n-1)(a_1^2-a_2)(b_1^2-b_2)<0$, proving $\lambda_{\max}(P(J_y J_y^\top+J_z J_z^\top)P)>1$ universally on $\PP$ (contrasting with $+n(1-|a_1|^2)(1-|b_1|^2)>0$ on $\PT$ and $0$ on $\PR$). At $n=2$, $\Psi_2^{\boxtimes}$ nonetheless obeys an exact super-additive Stam identity; general-degree multiplicative Stam ($n\ge 3$) remains open (supported numerically by 50-digit \texttt{mpmath} experiments).
+  \item \textbf{Exact Cayley Stability (all $n\ge 2$):} By Szeg\H{o}'s Composition Theorem, the $(2n+1)$-variable Cayley lift of $\boxt$ is $\Hp$-stable (zero-free on $\Hp^{2n+1}$, and strictly real-stable after a constant unit-modulus phase normalization).
 \end{enumerate}
-All core algebraic identities, matrix-positivity steps, Cram\'er--Rao reductions, and No-Go certificates are machine-checked in standalone Lean~4.36.0 (20/20 theorems, zero Mathlib, zero \texttt{sorryAx}, zero \texttt{Classical.choice}) alongside an AST-audited zero-float Python/SymPy suite. We conclude with three concrete open problems for $n\ge 5$, multiplicative Stam without Jacobian contraction, and the Compact Unitary Entropy Power Inequality.
+The elementary algebraic identities, matrix-positivity reductions, Cram\'er--Rao variance bounds, and No-Go certificates underlying these theorems are machine-checked over $\mathbb{Z}$ in standalone Lean~4.36.0 (20/20 theorems, zero Mathlib, zero \texttt{sorryAx}, zero \texttt{Classical.choice}), while the symbolic polynomial identities ($n\le 7$), degree-4 SOS identity, and exact $\mathbb{Q}[i]$/rational witnesses are verified by an AST-audited zero-float Python/SymPy suite. Analytic and complex-variable arguments are proved in full in the text. We conclude with three concrete open problems for $n\ge 5$, multiplicative Stam ($n\ge 3$), and the Compact Unitary Entropy Power Inequality ($n\ge 3$).
 \end{abstract}
 
 \noindent\textbf{Keywords:} finite free probability, unitary convolution, Szeg\H{o} composition, Schur--Cohn matrix, B\'ezoutian, Calogero--Moser system, Stam inequality, Cram\'er--Rao inequality, real-stable polynomials, Lean~4 formal verification.
@@ -102,7 +102,7 @@ In a landmark recent breakthrough, Garza-Vargas, Srivastava, and Stier~\cite{GVS
 This work develops the parallel theory for the two non-Euclidean multiplicative geometries: the positively curved circle $S^1$ ($\PT,\boxt$) and the negatively curved positive half-line $\R_{>0}$ ($\PP,\boxm$). Moving off the flat line $\R$ reveals three dramatic structural phenomena that are completely invisible in the additive setting:
 \begin{enumerate}[leftmargin=1.5em,itemsep=0.25em]
   \item \textbf{Calogero--Moser Spectral Shift:} Along the unitary and multiplicative heat semigroups (which correspond to expected characteristic polynomials of Brownian motion on $\Un$ and $\mathrm{GL}_n^+$~\cite{HallHo2022,Kabluchko2022}), the Euclidean root repulsion $\frac{1}{x_i-x_j}$ is replaced by trigonometric $\frac{1}{2}\cot\frac{\theta_i-\theta_j}{2}$ on $S^1$ and hyperbolic $\frac{1}{2}\coth\frac{y_i-y_j}{2}$ on $\R_{>0}$. Expanding $\|S\|_2^2$ generates an exact topological shift $\mp\frac{n(n^2-1)}{12}$: on $S^1$, $\PhiT(p)=\frac{1}{2}\sum_{i<j}\csc^2\frac{\theta_i-\theta_j}{2}-\frac{n(n^2-1)}{12}\ge 0$ vanishes uniquely at equidistant roots of unity $z^n-e^{i\alpha}$; on $\R_{>0}$, raw $\Phi_n^{\coth}(p)$ is bounded below by $+\frac{n(n^2-1)}{12}>0$ and fails Stam's inequality, forcing the introduction of the shifted pure-rational \emph{Calogero--Moser multiplicative Fisher information} $\PsiM(p):=\Phi_n^{\coth}(p)-\frac{n(n^2-1)}{12}=2\sum_{i<j}\frac{\lambda_i\lambda_j}{(\lambda_i-\lambda_j)^2}>0$.
-  \item \textbf{The Schur--Cohn--B\'ezoutian Bridge on $S^1$:} Whereas the additive proof of Stam's inequality in~\cite{GVSS2026} relies on G\aa rding hyperbolicity of homogeneous polynomials, on $S^1$ the Vandermonde--Lagrange factorization of the root-map Jacobians $J_\theta,J_\phi$ transforms the contraction inequality $P(J_\theta J_\theta^\top+J_\phi J_\phi^\top)P\preceq P$ into an \emph{exact, root-free matrix inequality} on the $(n-1)\times(n-1)$ Schur--Cohn matrix $B(p'/n)$ of the normalized derivative $p'/n$:
+  \item \textbf{The Schur--Cohn--B\'ezoutian Bridge on $S^1$:} Whereas the additive proof of Stam's inequality in~\cite{GVSS2026} relies on G\aa rding hyperbolicity of homogeneous polynomials, on $S^1$ the Vandermonde--Lagrange factorization of the root-map Jacobians $J_\theta,J_\phi$ transforms the contraction inequality $P(J_\theta J_\theta^\top+J_\phi J_\phi^\top)P\preceq P$ into an \emph{exact, root-free matrix inequality} on the covariance B\'ezoutian $K_p:=C_u P C_u^*\succeq 0$ (whose positive semidefiniteness is immediate by congruence, and which coincides identically with $n\,B(p'/n)$, $n$ times the classical $(n-1)\times(n-1)$ Schur--Cohn matrix of the normalized derivative $p'/n$):
   \begin{equation}\label{eq:sc-superadd-intro}
     \Delta_n(p,q) \;:=\; B\big((p\boxt q)'/n\big) - D_b B(p'/n) D_b^* - D_a B(q'/n) D_a^* \;\succeq\; 0.
   \end{equation}
@@ -120,7 +120,7 @@ This work develops the parallel theory for the two non-Euclidean multiplicative 
 \end{enumerate}
 
 \paragraph{Transparency and Verification.}
-All core algebraic identities, matrix positivity certificates, Cram\'er--Rao steps, and No-Go inequalities have been formally machine-checked in standalone Lean~4.36.0 (zero Mathlib, 20/20 theorems passing under \texttt{-DwarningAsError=true}, zero \texttt{sorryAx}, zero \texttt{Classical.choice}, zero \texttt{ofReduceBool}, zero \texttt{trustCompiler}) and independently verified by a self-auditing zero-float Python/SymPy script (\texttt{ZERO\_FLOAT\_AST\_CLEAN}). The full repository, Lean sources, and verification certificate are publicly archived at \url{https://github.com/lluiseriksson/unitary-multiplicative-finite-free-info}. This research was carried out with autonomous mathematical exploration, formalization, and verification assistance from Google Antigravity; the author takes full responsibility for all mathematical statements and proofs.
+The elementary integer/algebraic identities, matrix-positivity reductions, Cram\'er--Rao variance bounds, and No-Go inequalities underlying our theorems have been formally machine-checked over $\mathbb{Z}$ in standalone Lean~4.36.0 (zero Mathlib, 20/20 theorems passing under \texttt{-DwarningAsError=true}, zero \texttt{sorryAx}, zero \texttt{Classical.choice}, zero \texttt{ofReduceBool}, zero \texttt{trustCompiler}); the symbolic polynomial identities ($n\le 7$), degree-4 SOS identity, and exact $\mathbb{Q}[i]$/rational witnesses are independently verified by a self-auditing zero-float Python/SymPy script (\texttt{ZERO\_FLOAT\_AST\_CLEAN}, 5/5 \texttt{pytest}). All analytic, complex-variable, and polynomial-stability steps are proved in full in the text. The repository, Lean sources, verification certificate, and reproducible adversarial numerical script for Section~\ref{sec:open} are archived at \url{https://github.com/lluiseriksson/unitary-multiplicative-finite-free-info}. This research was carried out with autonomous mathematical exploration, formalization, and verification assistance from Google Antigravity; the author takes full responsibility for all mathematical statements and proofs.
 
 \section{Preliminaries: Convolutions, Heat Semigroups, and Calogero--Moser Fisher Information}\label{sec:prelim}
 
@@ -179,7 +179,9 @@ Then:
 \end{theorem}
 
 \begin{proof}
-\emph{(1)} The semigroup identities $h_t^{\T}\boxt h_s^{\T}=h_{t+s}^{\T}$ and $h_t^+\boxm h_s^+=h_{t+s}^+$ are immediate from~\eqref{eq:conv-def} since $e^{\mp\frac{t}{2}k(n-k)}e^{\mp\frac{s}{2}k(n-k)}=e^{\mp\frac{t+s}{2}k(n-k)}$. For $h_t^{\T}\in\PTs$, note that $h_t^{\T}(z)=\mathbb{E}[\det(zI-U_t)]$ is the expected characteristic polynomial of standard Brownian motion $U_t$ on $\Un$ started at $I$ (and equivalently the P\'olya--Schur circular heat kernel; see~\cite{HallHo2022,Kabluchko2022}). For $h_t^+\in\PPs$, write $h_t^+(x)=e^{\frac{t}{8}n^2}\sum_{k=0}^n (-1)^k\binom{n}{k}e^{-\frac{t}{2}(k-n/2)^2}x^{n-k}$; the Gaussian multiplier sequence $\gamma_k=e^{-\frac{t}{2}(k-n/2)^2}$ is a classic P\'olya--Schur multiplier sequence (by P\'olya--Schur's characterization via the entire Laguerre--P\'olya function $e^{-\frac{t}{2}x^2}$), so applying it to $(x-1)^n\in\PP$ produces a polynomial with all simple positive real roots for every $t>0$.
+We note that parts~(1) and~(2) build on the unitary/hyperbolic heat-flow framework of Hall--Ho~\cite{HallHo2022} and Kabluchko~\cite{Kabluchko2022} together with classical Calogero--Sutherland root dynamics, while parts~(3) and~(4) establish the unitary and multiplicative finite free De Bruijn identities and the shifted Calogero--Moser Fisher information $\PsiM$ in this setting.
+
+\emph{(1)} The semigroup identities $h_t^{\T}\boxt h_s^{\T}=h_{t+s}^{\T}$ and $h_t^+\boxm h_s^+=h_{t+s}^+$ are immediate from~\eqref{eq:conv-def} since $e^{\mp\frac{t}{2}k(n-k)}e^{\mp\frac{s}{2}k(n-k)}=e^{\mp\frac{t+s}{2}k(n-k)}$. For $h_t^{\T}\in\PTs$, observe that $h_t^{\T}(z)$ is the expected characteristic polynomial $\mathbb{E}[\det(zI-U_t)]$ of Brownian motion $U_t$ on $\mathrm{SU}(n)$ (or equivalently, rescaled Brownian motion on $\Un$ normalized to have unimodular determinant; see Hall--Ho~\cite{HallHo2022} and Kabluchko~\cite{Kabluchko2022}, who prove that all roots of $h_t^{\T}$ lie on $S^1$ and are strictly simple for every $t>0$, with $h_t^{\T}(z)\to z^n+(-1)^n$ as $t\to\infty$). For $h_t^+\in\PPs$, write $h_t^+(x)=e^{\frac{t}{8}n^2}\sum_{k=0}^n (-1)^k\binom{n}{k}e^{-\frac{t}{2}(k-n/2)^2}x^{n-k}$; the Gaussian multiplier sequence $\gamma_k=e^{-\frac{t}{2}(k-n/2)^2}$ is a strict P\'olya--Schur multiplier sequence (generated by the Laguerre--P\'olya function $e^{-\frac{t}{2}x^2}$ with strictly log-concave coefficients $\gamma_k^2 > \gamma_{k-1}\gamma_{k+1}$), which maps $(x-1)^n\in\PP$ into $\PPs$ (strictly simple positive real roots for every $t>0$; see Borcea--Br\"and\'en~\cite{BorceaBranden2009}).
 
 \emph{(2)} On monomials $z^{n-k}$, $(\theta-\frac{n}{2})^2 z^{n-k} = (\frac{n}{2}-k)^2 z^{n-k} = (\frac{n^2}{4}-k(n-k))z^{n-k}$, confirming both PDEs. Writing $p_t(z)=\prod_{j=1}^n(z-z_j(t))$ and evaluating the PDE at a simple root $z=z_j(t)$ uses
 \[
@@ -218,24 +220,24 @@ using the combinatorial identity $3n(n-1)+n(n-1)(n-2)=n(n^2-1)$ (Lean~4, \texttt
 
 \section{Doubly Stochastic Jacobians, Score Intertwining, and Universal Monotonicity}\label{sec:intertwining}
 
-For $p,q\in\PTs$ with roots $u_j=e^{i\theta_j}$ and $v_j=e^{i\phi_j}$, let $r=p\boxt q\in\PTs$ have roots $w_k=e^{i\psi_k}$ (simplicity of $r$ holds on an open dense set, and in fact everywhere on $\PTs\times\PTs$ by Szeg\H{o} circular interlacing). Define the root-map Jacobian matrices $J_\theta,J_\phi\in\R^{n\times n}$ by $(J_\theta)_{kj}=\frac{\partial\psi_k}{\partial\theta_j}$ and $(J_\phi)_{kj}=\frac{\partial\psi_k}{\partial\phi_j}$. Define $J_y,J_z\in\R^{n\times n}$ identically on $\PPs$ via $(J_y)_{kj}=\frac{\partial w_k^{\log}}{\partial y_j}$ where $\mu_k=e^{w_k^{\log}}$ are the roots of $p\boxm q$.
+For $p,q\in\PTs$ with roots $u_j=e^{i\theta_j}$ and $v_j=e^{i\phi_j}$, let $r=p\boxt q\in\PT$ have roots $w_k=e^{i\psi_k}$. We first work on the open dense subset $\mathcal{U}^{\T}:=\{(p,q)\in\PTs\times\PTs : p\boxt q\in\PTs\}$ (which is dense because $\Disc(p\boxt q)$ is a polynomial in the coefficients of $(p,q)$ that does not vanish identically: at $q(z)=(z-1)^n$, $p\boxt q=p\in\PTs$, and hence in any neighborhood of $(p,(z-1)^n)$ there are pairs in $\mathcal{U}^{\T}$; in fact, Theorem~\ref{thm:intertwining}(4) will immediately prove $\mathcal{U}^{\T}=\PTs\times\PTs$). On $\mathcal{U}^{\T}$, the roots $w_k$ are smooth functions of $(\theta,\phi)$ by the implicit function theorem, and we define the root-map Jacobian matrices $J_\theta,J_\phi\in\R^{n\times n}$ by $(J_\theta)_{kj}=\frac{\partial\psi_k}{\partial\theta_j}$ and $(J_\phi)_{kj}=\frac{\partial\psi_k}{\partial\phi_j}$. Define $\mathcal{U}^+:=\{(p,q)\in\PPs\times\PPs : p\boxm q\in\PPs\}$ and $J_y,J_z\in\R^{n\times n}$ identically on $\mathcal{U}^+$ via $(J_y)_{kj}=\frac{\partial w_k^{\log}}{\partial y_j}$ where $\mu_k=e^{w_k^{\log}}$ are the roots of $p\boxm q$.
 
 \begin{theorem}[Analytic Root-Map Jacobians, Doubly Stochasticity, Intertwining, and Universal Monotonicity]\label{thm:intertwining}
 Let $n\ge 2$.
 \begin{enumerate}[leftmargin=1.5em,itemsep=0.25em]
-  \item \textbf{Closed-Form Jacobians:} For $p,q\in\PTs$ (resp.\ $\PPs$) with $r=p\boxt q$ (resp.\ $p\boxm q$) having simple roots $w_1,\dots,w_n$,
+  \item \textbf{Closed-Form Jacobians:} For $(p,q)\in\mathcal{U}^{\T}$ (resp.\ $\mathcal{U}^+$) with $r=p\boxt q$ (resp.\ $p\boxm q$) having simple roots $w_1,\dots,w_n$,
   \begin{equation}\label{eq:jac-formula}
     (J_\theta)_{kj} = \frac{u_j\Big(\frac{p(z)}{z-u_j}\boxt q(z)\Big)\Big|_{z=w_k}}{w_k r'(w_k)}, \qquad
     (J_\phi)_{kj} = \frac{v_j\Big(p(z)\boxt\frac{q(z)}{z-v_j}\Big)\Big|_{z=w_k}}{w_k r'(w_k)},
   \end{equation}
-  where degree-$(n-1)$ factors are viewed as degree-$n$ polynomials with leading coefficient $0$ under~\eqref{eq:conv-def}. The identical formula holds for $J_y,J_z$ on $\PPs$.
-  \item \textbf{Doubly Stochasticity:} Both $J_\theta,J_\phi$ (on $\PTs$) and $J_y,J_z$ (on $\PPs$) have strictly positive entries and satisfy $J\mathbf{1}=\mathbf{1}$ and $\mathbf{1}^\top J=\mathbf{1}^\top$.
-  \item \textbf{Exact Score Intertwining:}
+  where degree-$(n-1)$ factors are viewed as degree-$n$ polynomials with leading coefficient $0$ under~\eqref{eq:conv-def}. The identical formula holds for $J_y,J_z$ on $\mathcal{U}^+$.
+  \item \textbf{Doubly Stochasticity:} Both $J_\theta,J_\phi$ (on $\mathcal{U}^{\T}$) and $J_y,J_z$ (on $\mathcal{U}^+$) are entrywise nonnegative ($J_{kj}\ge 0$) and satisfy $J\mathbf{1}=\mathbf{1}$ and $\mathbf{1}^\top J=\mathbf{1}^\top$.
+  \item \textbf{Exact Score Intertwining:} On $\mathcal{U}^{\T}$ and $\mathcal{U}^+$,
   \begin{equation}\label{eq:intertwining}
     \Scot(\psi) = J_\theta \Scot(\theta) = J_\phi \Scot(\phi), \qquad
     \Scoth(w^{\log}) = J_y \Scoth(y) = J_z \Scoth(z).
   \end{equation}
-  \item \textbf{Universal Fisher Information and Entropy Monotonicity:} For all $n\ge 2$ and all $p,q\in\PTs$ (resp.\ $\PPs$),
+  \item \textbf{Universal Simplicity, Fisher Information Monotonicity, and Entropy Monotonicity:} For every $n\ge 2$ and every $(p,q)\in\PTs\times\PTs$ (resp.\ $\PPs\times\PPs$), the convolution $p\boxt q$ lies in $\PTs$ (resp.\ $p\boxm q\in\PPs$), and
   \begin{align}
     \PhiT(p\boxt q) &\le \min\!\big(\PhiT(p),\,\PhiT(q)\big), &
     \chiT(p\boxt q) &\ge \max\!\big(\chiT(p),\,\chiT(q)\big), \label{eq:mono-unit}\\
@@ -246,17 +248,33 @@ Let $n\ge 2$.
 \end{theorem}
 
 \begin{proof}
-\emph{(1)} Differentiating $p(z)=\prod_l(z-u_l)$ with $u_j=e^{i\theta_j}$ gives $\frac{\partial p}{\partial\theta_j}(z)=-i u_j \frac{p(z)}{z-u_j}$. By linearity of $\boxt$ in $p$, $\frac{\partial r}{\partial\theta_j}(z)=-i u_j(\frac{p(z)}{z-u_j}\boxt q)(z)$. Implicit differentiation of $r(e^{i\psi_k})=0$ yields $i w_k r'(w_k)\frac{\partial\psi_k}{\partial\theta_j}+\frac{\partial r}{\partial\theta_j}(w_k)=0$, giving~\eqref{eq:jac-formula}. On $\PPs$, $u_j=e^{y_j}$ replaces $i$ by $1$ on both sides, yielding the identical expression.
+\emph{(1)} Differentiating $p(z)=\prod_l(z-u_l)$ with $u_j=e^{i\theta_j}$ gives $\frac{\partial p}{\partial\theta_j}(z)=-i u_j \frac{p(z)}{z-u_j}$. By linearity of $\boxt$ in $p$, $\frac{\partial r}{\partial\theta_j}(z)=-i u_j(\frac{p(z)}{z-u_j}\boxt q)(z)$. Implicit differentiation of $r(e^{i\psi_k})=0$ yields $i w_k r'(w_k)\frac{\partial\psi_k}{\partial\theta_j}+\frac{\partial r}{\partial\theta_j}(w_k)=0$, giving~\eqref{eq:jac-formula}. On $\mathcal{U}^+$, $u_j=e^{y_j}$ replaces $i$ by $1$ on both sides, yielding the identical expression.
 
-\emph{(2)} \emph{Row sums:} Rotating $p(z)\mapsto p(e^{-i\alpha}z)$ (resp.\ scaling $p(x)\mapsto e^{n\alpha}p(e^{-\alpha}x)$) shifts every angle $\theta_j\mapsto\theta_j+\alpha$ (resp.\ $y_j\mapsto y_j+\alpha$) and shifts every output angle $\psi_k\mapsto\psi_k+\alpha$; differentiating at $\alpha=0$ yields $J_\theta\mathbf{1}=\mathbf{1}$. \emph{Column sums:} Since $a_n(r)=a_n(p)a_n(q)$, $\sum_{k=1}^n \psi_k \equiv \sum_{j=1}^n\theta_j+\sum_{j=1}^n\phi_j \pmod{2\pi}$ (and exact equality on $\PP$); differentiating with respect to $\theta_j$ gives $\mathbf{1}^\top J_\theta=\mathbf{1}^\top$. \emph{Strict positivity:} Moving a single root $u_j\mapsto u_j e^{i\varepsilon}$ ($\varepsilon>0$) strictly advances the argument of $p$ counterclockwise on $S^1\setminus\{u_j\}$, so the polynomial $(1-\lambda)p(z)+\lambda p(z)e^{-i\varepsilon}\frac{z-u_j e^{i\varepsilon}}{z-u_j}$ remains in $\PT$ for all $\lambda\in[0,1]$; equivalently, $p(z)$ and $u_j\frac{p(z)}{z-u_j}$ strictly interlace on $S^1$. By Szeg\H{o}'s Composition Theorem~\cite{Szego1922} (and on $\PP$ by real-root interlacing preservation of $\boxm$~\cite{MSS2022}), the convolution with $q$ preserves circular (resp.\ real) interlacing, ensuring $\frac{\partial\psi_k}{\partial\theta_j}>0$ (resp.\ $\frac{\partial w_k^{\log}}{\partial y_j}>0$) for every $k,j$.
+\emph{(2)} \emph{Row sums:} Rotating $p(z)\mapsto p(e^{-i\alpha}z)$ (resp.\ scaling $p(x)\mapsto e^{n\alpha}p(e^{-\alpha}x)$) shifts every angle $\theta_j\mapsto\theta_j+\alpha$ (resp.\ $y_j\mapsto y_j+\alpha$) and shifts every output angle $\psi_k\mapsto\psi_k+\alpha$; differentiating at $\alpha=0$ yields $J_\theta\mathbf{1}=\mathbf{1}$. \emph{Column sums:} Since $a_n(r)=a_n(p)a_n(q)$, $\sum_{k=1}^n \psi_k \equiv \sum_{j=1}^n\theta_j+\sum_{j=1}^n\phi_j \pmod{2\pi}$ (and exact equality on $\PP$); differentiating with respect to $\theta_j$ gives $\mathbf{1}^\top J_\theta=\mathbf{1}^\top$.
 
-\emph{(3)} Because $\boxt$ is associative and commutative,
+\emph{Entrywise nonnegativity ($J_\theta\ge 0$ on $\mathcal{U}^{\T}$):} Fix $(p,q)\in\mathcal{U}^{\T}$ and $j\in\{1,\dots,n\}$. For complex $t$ near $0$, perturb the single root $u_j$ to $u_j(t):=u_j e^{it}$ while keeping all $u_l$ ($l\neq j$) and all roots $v_1,\dots,v_n$ of $q$ fixed, and let $p_t(z):=(z-u_j e^{it})\prod_{l\neq j}(z-u_l)$. Since $r=p\boxt q$ has simple roots $w_1,\dots,w_n\in S^1$, by the holomorphic implicit function theorem the roots $w_k(t)$ of $r_t:=p_t\boxt q$ are analytic in a neighborhood of $t=0$ with
 \[
-  (p\boxt h_t^{\T})\boxt q \;=\; (p\boxt q)\boxt h_t^{\T} \;=\; p\boxt(q\boxt h_t^{\T}).
+  w_k(t) = w_k \exp\!\big(i t (J_\theta)_{kj} + O(t^2)\big) = w_k\big(1 + i t (J_\theta)_{kj} + O(t^2)\big).
 \]
-Differentiating the output root vector $\psi(t)$ at $t=0$ by the chain rule and substituting the Calogero--Sutherland velocities~\eqref{eq:root-flows} from Theorem~\ref{thm:debruijn}(2) gives $\Scot(\psi)=J_\theta\Scot(\theta)=J_\phi\Scot(\phi)$ immediately. The identical argument with $h_t^+$ yields $\Scoth(w^{\log})=J_y\Scoth(y)=J_z\Scoth(z)$.
+Now evaluate along the positive imaginary axis $t=i\delta$ ($\delta>0$ small). Then $|u_j(i\delta)| = e^{-\delta} < 1$, while $|u_l|=1$ ($l\neq j$) and $|v_m|=1$ for all $m$. Thus every root of $p_{i\delta}$ and every root of $q$ lies in the closed unit disk $\overline{\D}$. By Szeg\H{o}'s Composition Theorem~\cite{Szego1922} applied to the circular region $\overline{\D}$ (since $\overline{\D}\cdot\overline{\D}=\overline{\D}$), every root $w_k(i\delta)$ of $r_{i\delta}=p_{i\delta}\boxt q$ satisfies $|w_k(i\delta)|\le 1$. Comparing with the Taylor expansion at $t=i\delta$,
+\[
+  |w_k(i\delta)| = \big|1 - \delta (J_\theta)_{kj} + O(\delta^2)\big| = 1 - \delta (J_\theta)_{kj} + O(\delta^2) \;\le\; 1
+\]
+for all sufficiently small $\delta>0$, which forces $(J_\theta)_{kj}\ge 0$ immediately! By symmetry, $(J_\phi)_{kj}\ge 0$.
 
-\emph{(4)} Every doubly stochastic matrix $J$ satisfies $\|J\|_{2\to 2}=1$ (by Birkhoff--von Neumann convexity or $\|Jv\|_2^2\le\|v\|_2^2$). Hence $\PhiT(p\boxt q)=\|J_\theta\Scot(\theta)\|_2^2\le\|\Scot(\theta)\|_2^2=\PhiT(p)$, and symmetrically $\le\PhiT(q)$. The same argument gives $\Phi_n^{\coth}(p\boxm q)\le\min(\Phi_n^{\coth}(p),\Phi_n^{\coth}(q))$, and subtracting the universal constant $\frac{n(n^2-1)}{12}$ yields~\eqref{eq:mono-pos}. Finally, for unitary entropy monotonicity, apply $\PhiT((p\boxt q)\boxt h_t^{\T}) = \PhiT((p\boxt h_t^{\T})\boxt q) \le \PhiT(p\boxt h_t^{\T})$ for all $t\ge 0$ and integrate from $t=0$ to $\infty$ using Theorem~\ref{thm:debruijn}(3) and $\lim_{t\to\infty}\chiT(p_t^{\T})=\frac{n}{2}\log n$:
+\emph{Entrywise nonnegativity ($J_y\ge 0$ on $\mathcal{U}^+$):} Fix $(p,q)\in\mathcal{U}^+$ and $j\in\{1,\dots,n\}$, and perturb $u_j\mapsto u_j e^t$ for complex $t$ near $0$, so $w_k(t)=w_k(1 + t (J_y)_{kj} + O(t^2))$. At $t=i\delta$ ($\delta\in(0,\pi/2)$ small), $\operatorname{Im}(u_j e^{i\delta})=u_j\sin\delta > 0$, so all roots of $p_{i\delta}$ lie in the closed upper half-plane $\overline{\Hp}$ while all roots of $q$ lie in $\R_{>0}$. Since $\overline{\Hp}$ is a circular region in $\widehat{\C}$ invariant under multiplication by $\R_{>0}$ ($\overline{\Hp}\cdot\R_{>0}=\overline{\Hp}$), Szeg\H{o}'s Composition Theorem~\cite{Szego1922} implies $w_k(i\delta)\in\overline{\Hp}$, i.e.\ $\operatorname{Im}(w_k(i\delta)) = \delta w_k (J_y)_{kj} + O(\delta^2) \ge 0$ for small $\delta>0$. Because $w_k>0$, this forces $(J_y)_{kj}\ge 0$, and symmetrically $(J_z)_{kj}\ge 0$.
+
+\emph{(3)} Because $\boxt$ is associative and commutative, $(p\boxt h_t^{\T})\boxt q = (p\boxt q)\boxt h_t^{\T} = p\boxt(q\boxt h_t^{\T})$. Differentiating the simple output root vector $\psi(t)$ at $t=0$ on $\mathcal{U}^{\T}$ by the chain rule and substituting the Calogero--Sutherland velocities~\eqref{eq:root-flows} from Theorem~\ref{thm:debruijn}(2) gives $\Scot(\psi)=J_\theta\Scot(\theta)=J_\phi\Scot(\phi)$ immediately. The identical argument with $h_t^+$ on $\mathcal{U}^+$ yields $\Scoth(w^{\log})=J_y\Scoth(y)=J_z\Scoth(z)$.
+
+\emph{(4)} Every entrywise nonnegative doubly stochastic matrix $J$ satisfies $\|J\|_{2\to 2}=1$ (by Birkhoff--von Neumann convexity). Hence on $\mathcal{U}^{\T}$,
+\[
+  \PhiT(p\boxt q)=\|J_\theta\Scot(\theta)\|_2^2\le\|\Scot(\theta)\|_2^2=\PhiT(p),
+\]
+and symmetrically $\PhiT(p\boxt q)\le\PhiT(q)$. Now let $(p,q)\in\PTs\times\PTs$ be \emph{arbitrary}. Since $\mathcal{U}^{\T}$ is dense in $\PTs\times\PTs$, choose a sequence $(p_m,q_m)\in\mathcal{U}^{\T}$ converging to $(p,q)$. Then $r_m:=p_m\boxt q_m\to r:=p\boxt q$, and by~\eqref{eq:cm-S1},
+\[
+  \frac{1}{2}\sum_{1\le i<j\le n}\csc^2\!\left(\frac{\psi_i^{(m)}-\psi_j^{(m)}}{2}\right) = \PhiT(r_m) + \frac{n(n^2-1)}{12} \;\le\; \PhiT(p_m) + \frac{n(n^2-1)}{12} \;\longrightarrow\; \PhiT(p) + \frac{n(n^2-1)}{12} < \infty.
+\]
+Thus no two roots of $r_m$ can coalesce in the limit, proving that $r=p\boxt q$ has strictly simple roots ($r\in\PTs$, i.e.\ $\mathcal{U}^{\T}=\PTs\times\PTs$) and that~\eqref{eq:mono-unit} for $\PhiT$ holds on all of $\PTs\times\PTs$. The identical density-and-compactness argument using~\eqref{eq:cm-Rpos} and $\Phi_n^{\coth}(p_m\boxm q_m)\le\Phi_n^{\coth}(p_m)$ proves $\mathcal{U}^+=\PPs\times\PPs$ and~\eqref{eq:mono-pos} on all of $\PPs\times\PPs$. Finally, for unitary entropy monotonicity, apply $\PhiT((p\boxt q)\boxt h_t^{\T}) = \PhiT((p\boxt h_t^{\T})\boxt q) \le \PhiT(p\boxt h_t^{\T})$ for all $t\ge 0$ and integrate from $t=0$ to $\infty$ using Theorem~\ref{thm:debruijn}(3) and $\lim_{t\to\infty}\chiT(p_t^{\T})=\frac{n}{2}\log n$:
 \[
   \frac{n}{2}\log n - \chiT(p\boxt q) = \int_0^\infty \PhiT\big((p\boxt q)\boxt h_t^{\T}\big)\,dt \;\le\; \int_0^\infty \PhiT(p\boxt h_t^{\T})\,dt = \frac{n}{2}\log n - \chiT(p),
 \]
@@ -307,18 +325,21 @@ Because $\sum_{j=1}^n\Scoth_j(y)=0$, we may replace $\lambda_j$ by $\lambda_j-\b
 Let $P:=I_n-\frac{1}{n}\mathbf{1}\mathbf{1}^\top$ be the orthogonal projection onto $\mathbf{1}^\perp\subset\R^n$. We first record the exact four-line bridge from Jacobian contraction to Unitary Stam.
 
 \begin{lemma}[Contraction Implies Unitary Stam]\label{lem:contr-stam}
-For any $p,q\in\PTs$ with non-equidistant roots ($\PhiT(p),\PhiT(q)>0$), if the root-map Jacobians satisfy the operator contraction
+For any $p,q\in\PTs$ with $\PhiT(p),\PhiT(q)>0$, if the root-map Jacobians satisfy the operator contraction
 \begin{equation}\label{eq:jac-contr}
   P\big(J_\theta J_\theta^\top + J_\phi J_\phi^\top\big)P \;\preceq\; P,
 \end{equation}
 then the \emph{Unitary Finite Free Stam Inequality} holds:
 \begin{equation}\label{eq:unit-stam}
-  \frac{1}{\PhiT(p\boxt q)} \;\ge\; \frac{1}{\PhiT(p)} + \frac{1}{\PhiT(q)}.
+  \PhiT(p\boxt q)\big(\PhiT(p)+\PhiT(q)\big) \;\le\; \PhiT(p)\PhiT(q),
+  \qquad\text{equivalently}\qquad
+  \frac{1}{\PhiT(p\boxt q)} \;\ge\; \frac{1}{\PhiT(p)} + \frac{1}{\PhiT(q)},
 \end{equation}
+under the standard convention $1/0=+\infty$ when $p\boxt q$ is equidistant ($\PhiT(p\boxt q)=0$).
 \end{lemma}
 
 \begin{proof}
-Since $\Scot(\psi)\in\mathbf{1}^\perp$ and $\Scot(\psi)=J_\theta\Scot(\theta)=J_\phi\Scot(\phi)$ (Theorem~\ref{thm:intertwining}), for any $\alpha,\beta>0$ with $\alpha+\beta=1$, Cauchy--Schwarz in $\R^{2n}$ yields
+If $\PhiT(p\boxt q)=0$, then~\eqref{eq:unit-stam} holds trivially. Otherwise $\|\Scot(\psi)\|_2>0$. Since $\Scot(\psi)\in\mathbf{1}^\perp$ and $\Scot(\psi)=J_\theta\Scot(\theta)=J_\phi\Scot(\phi)$ (Theorem~\ref{thm:intertwining}), for any $\alpha,\beta>0$ with $\alpha+\beta=1$, Cauchy--Schwarz in $\R^{2n}$ yields
 \begin{align*}
   \|\Scot(\psi)\|_2^2 &= \big\langle \Scot(\psi),\, \alpha J_\theta\Scot(\theta) + \beta J_\phi\Scot(\phi)\big\rangle \\
   &= \alpha\big\langle J_\theta^\top\Scot(\psi),\,\Scot(\theta)\big\rangle + \beta\big\langle J_\phi^\top\Scot(\psi),\,\Scot(\phi)\big\rangle \\
@@ -375,10 +396,15 @@ Let $p,q\in\PTs$ with roots $u,v\in(S^1)^n$ and normalized coefficients $a_k,b_k
 \[
   \sum_{m,l=1}^n (H_u)_{ml} z^{n-m}\bar{\zeta}^{n-l} = \sum_{j=1}^n \frac{p(z)\overline{p(\zeta)}}{(z-u_j)(\bar{\zeta}-u_j^{-1})} = \frac{\big(z p'(z)-\tfrac{n}{2}p(z)\big)\overline{p(\zeta)} + p(z)\overline{\big(\zeta p'(\zeta)-\tfrac{n}{2}p(\zeta)\big)}}{z\bar{\zeta}-1},
 \]
-by partial fractions using $\frac{1}{(z-u_j)(\bar{\zeta}-u_j^{-1})}=\frac{1}{z\bar{\zeta}-1}\big(\frac{u_j}{z-u_j}+\frac{1}{u_j\bar{\zeta}-1}\big)$ and $\sum_j\frac{u_j}{z-u_j}=\frac{zp'(z)}{p(z)}-n$. Expanding the quotient of $z\bar{\zeta}-1$ in monomials gives, for $1\le m,l\le n$,
+by the exact partial-fraction identity $\frac{1}{(z-u_j)(\bar{\zeta}-u_j^{-1})}=\frac{1}{z\bar{\zeta}-1}\big(\frac{u_j}{z-u_j}+\frac{\bar{\zeta}}{\bar{\zeta}-u_j^{-1}}\big)$ together with $\sum_{j=1}^n\frac{u_j}{z-u_j}=\frac{zp'(z)}{p(z)}-n$ and $\sum_{j=1}^n\frac{\bar{\zeta}}{\bar{\zeta}-u_j^{-1}}=\frac{\bar{\zeta}\overline{p'(\zeta)}}{\overline{p(\zeta)}}$. Writing $p(z)=\sum_{r=0}^n c_r z^{n-r}$, dividing the numerator by $z\bar{\zeta}-1$, and extracting the coefficient of $z^{n-m}\bar{\zeta}^{n-l}$ yields
+\[
+  (H_u)_{ml} = \sum_{r=0}^{m-1} (n-l+m-2r)\, c_r\overline{c_{r+l-m}} \qquad (1\le m\le l\le n).
+\]
+Notice that for any index $r$ with $r+l-m\le n$ and $r > n-l$, setting $r' := n-r-l+m$ pairs $r$ with $r'\in\{n-l+1,\dots,m-1\}$; by self-inversivity $\overline{c_k}=(-1)^n\overline{c_n}c_{n-k}$ we have $c_r\overline{c_{r+l-m}}=c_{r'}\overline{c_{r'+l-m}}$ while $(n-l+m-2r')=-(n-l+m-2r)$, so all terms with $r>n-l$ cancel pairwise identically (and the middle term $2r=n-l+m$, when integer, has weight $0$). Setting $d:=m-r$ therefore restricts the sum symmetrically to $\max(1,m+l-n)\le d\le\min(m,l)$:
 \[
   (H_u)_{ml} = \sum_{d=\max(1,m+l-n)}^{\min(m,l)} (n-m-l+2d)\, c_{m-d}(p)\overline{c_{l-d}(p)}.
 \]
+Note that $K_p=C_u P C_u^*\succeq 0$ is already immediate by Hermitian congruence; we now identify $K_p$ explicitly with $n B(p'/n)$.
 Next, the vector $g_u:=C_u\mathbf{1}$ has entries $(g_u)_m = \operatorname{coeff}_{n-m}\big(\sum_j u_j\frac{p(z)}{z-u_j}\big) = \operatorname{coeff}_{n-m}\big(zp'(z)-np(z)\big) = -m\,c_m(p) = -m(-1)^m\binom{n}{m}a_m$. Setting $p(z)=(z-1)^n$ ($a_k\equiv 1$, where $C_u\mathbf{1}$ spans the rank-1 matrix $H_u=\frac{1}{n}g_u g_u^*$) proves the exact binomial identity
 \begin{equation}\label{eq:binom-sum}
   \sum_{d=\max(1,m+l-n)}^{\min(m,l)} (n-m-l+2d)\binom{n}{m-d}\binom{n}{l-d} \;=\; \frac{m\,l}{n}\binom{n}{m}\binom{n}{l}.
@@ -446,24 +472,24 @@ We now extract the universal rank-2 Schur product kernel $U_n\succeq 0$ and prov
 \end{theorem}
 
 \begin{proof}
-\emph{(1)} The rank-2 Gram decomposition $U_n=\frac{1}{n}v_1 v_1^\top+\frac{1}{n-2}v_2 v_2^\top\succeq 0$ is immediate from~\eqref{eq:Un-def} since $v_1$ and $v_2$ are linearly independent for $n\ge 3$ (verified in Lean~4, \texttt{thm19\_Un\_rank2\_kernel\_nonneg}). For boundary annihilation, observe from~\eqref{eq:Kp-formula} and~\eqref{eq:DeltaK-fac} that whenever $m=1$ (for any $1\le l\le n-1$), the summation range $\max(1,1+l-n)\le d\le\min(1,l)$ collapses to the \emph{single} index $d=1$! Thus $(K_p)_{1l}=(-1)^{l-1} W_1(1,l)(a_0\overline{a_{l-1}}-a_1\overline{a_l})$ and $(\Delta_K)_{1l}=(-1)^{l-1}W_1(1,l)(a_0\overline{a_{l-1}}-a_1\overline{a_l})(b_0\overline{b_{l-1}}-b_1\overline{b_l})$, where $W_1(1,l)=(n-l+1)\binom{n}{0}\binom{n}{l-1} = n\binom{n-1}{l-1}$. Therefore
+\emph{(1)} The rank-2 Gram decomposition $U_n=\frac{1}{n}v_1 v_1^\top+\frac{1}{n-2}v_2 v_2^\top\succeq 0$ is immediate from~\eqref{eq:Un-def} since $v_1$ and $v_2$ are linearly independent for $n\ge 3$ (verified in Lean~4, \texttt{thm19\_Un\_rank2\_kernel\_nonneg}). For boundary annihilation, observe from~\eqref{eq:Kp-formula} and~\eqref{eq:DeltaK-fac} that whenever $m=1$ (for any $1\le l\le n-1$), the summation range $\max(1,1+l-n)\le d\le\min(1,l)$ collapses to the \emph{single} index $d=1$! Thus $(K_p)_{1l}=(-1)^{l-1} W_1(1,l)(a_0\overline{a_{l-1}}-a_1\overline{a_l})$, $(K_q)_{1l}=(-1)^{l-1}W_1(1,l)(b_0\overline{b_{l-1}}-b_1\overline{b_l})$, and $(\Delta_K)_{1l}=(-1)^{l-1}W_1(1,l)(a_0\overline{a_{l-1}}-a_1\overline{a_l})(b_0\overline{b_{l-1}}-b_1\overline{b_l})$, where $W_1(1,l)=(n-l+1)\binom{n}{0}\binom{n}{l-1} = n\binom{n-1}{l-1}$. Multiplying directly (without dividing by $(K_p)_{1l}$ or $(K_q)_{1l}$), since $(U_n)_{1l}=\frac{(-1)^{l-1}}{n\binom{n-1}{l-1}}=\frac{(-1)^{l-1}}{W_1(1,l)}$, we have
 \[
-  \frac{(\Delta_K)_{1l}}{(K_p)_{1l}(K_q)_{1l}} = \frac{(-1)^{l-1}}{n\binom{n-1}{l-1}} = (U_n)_{1l},
+  (U_n)_{1l}(K_p)_{1l}(K_q)_{1l} = (-1)^{l-1} W_1(1,l)\big(a_0\overline{a_{l-1}}-a_1\overline{a_l}\big)\big(b_0\overline{b_{l-1}}-b_1\overline{b_l}\big) = (\Delta_K)_{1l},
 \]
-so $R_n(p,q)_{1l}=0$ for all $1\le l\le n-1$. Similarly, when $m=n-1$ and $1\le l\le n-1$, the summation range $\max(1,l-1)\le d\le l$ contains at most the two indices $d=l-1$ (for $l\ge 2$) and $d=l$. For $d=l-1$, we have $m-d=n-l$ and $l-d=1$, so by self-inversivity~\eqref{eq:self-inversive},
+so $R_n(p,q)_{1l}=0$ identically for all $1\le l\le n-1$. Similarly, when $m=n-1$ and $1\le l\le n-1$, the summation range $\max(1,l-1)\le d\le l$ contains at most the two indices $d=l-1$ (for $l\ge 2$) and $d=l$. For $d=l-1$, we have $m-d=n-l$ and $l-d=1$, so by self-inversivity~\eqref{eq:self-inversive},
 \[
   a_{m-d}\overline{a_{l-d}} - a_m\overline{a_l} = a_{n-l}\overline{a_1} - a_{n-1}\overline{a_l} = (a_n\overline{a_l})\overline{a_1} - (a_n\overline{a_1})\overline{a_l} \equiv 0.
 \]
-Thus only the single term $d=l$ survives at $m=n-1$, with binomial weight $(n-(n-1)-l+2l)\binom{n}{n-1-l}\binom{n}{0}=(l+1)\binom{n}{l+1}=n\binom{n-1}{l}$. Meanwhile, substituting $m=n-1$ into~\eqref{eq:Un-def} (using $\binom{n-1}{n-2}=n-1$, $(n-l)+n(l-1)=(n-1)l$, and $\frac{n-l}{l}\binom{n-1}{l-1}=\binom{n-1}{l}$) gives
+Thus only the single term $d=l$ survives at $m=n-1$, with binomial weight $W_l(n-1,l)=(n-(n-1)-l+2l)\binom{n}{n-1-l}\binom{n}{0}=(l+1)\binom{n}{l+1}=n\binom{n-1}{l}$. Meanwhile, substituting $m=n-1$ into~\eqref{eq:Un-def} (using $\binom{n-1}{n-2}=n-1$, $(n-l)+n(l-1)=(n-1)l$, and $\frac{n-l}{l}\binom{n-1}{l-1}=\binom{n-1}{l}$) gives
 \[
   (U_n)_{n-1,l} = \frac{(-1)^{l-(n-1)}}{n(n-1)\binom{n-1}{l-1}}\left(1 + \frac{n(l-1)}{n-l}\right) = \frac{(-1)^{l-(n-1)}}{n(n-1)\binom{n-1}{l-1}}\cdot\frac{(n-1)l}{n-l} = \frac{(-1)^{l-(n-1)}}{n\binom{n-1}{l}},
 \]
-which matches the signed reciprocal of the unique surviving weight $n\binom{n-1}{l}$ identically! Hence $R_n(p,q)_{n-1,l}=0$ for all $1\le l\le n-1$, and by Hermitian symmetry $R_n(p,q)_{ml}=0$ on the entire boundary $m\in\{1,n-1\}$ or $l\in\{1,n-1\}$ for all $n\ge 3$.
+so $(U_n)_{n-1,l}(K_p)_{n-1,l}(K_q)_{n-1,l}=(\Delta_K)_{n-1,l}$ directly without division! Hence $R_n(p,q)_{n-1,l}=0$ for all $1\le l\le n-1$, and by Hermitian symmetry $R_n(p,q)_{ml}=0$ on the entire boundary $m\in\{1,n-1\}$ or $l\in\{1,n-1\}$ for all $n\ge 3$.
 
 \emph{(2)} Since $K_p=n B(p'/n)\succeq 0$, $K_q=n B(q'/n)\succeq 0$, and $U_n\succeq 0$, the Schur Product Theorem~\cite{Schur1911} implies $U_n\circ K_p\circ K_q\succeq 0$ for every $n\ge 3$.
 \begin{itemize}[leftmargin=1.4em,itemsep=0.15em]
   \item For $n=2$,~\eqref{eq:DeltaK-fac} is the $1\times 1$ scalar $2(1-|a_1|^2)(1-|b_1|^2)\ge 0$. Writing $x=\cos^2\alpha=|a_1|^2$, $y=\cos^2\beta=|b_1|^2$, we have $z=\cos^2\gamma=xy$ and $\Phi_2^{\T}(p)=\frac{x}{2(1-x)}$, whence $\frac{2(1-xy)}{xy}=\frac{2(1-x)}{x}+\frac{2(1-y)}{y}+\frac{1}{2}\frac{2(1-x)}{x}\frac{2(1-y)}{y}$ (Lean~4, \texttt{thm07\_n2\_unitary\_super\_stam}), and $1-\sin^2\gamma=\cos^2\alpha\cos^2\beta=(1-\sin^2\alpha)(1-\sin^2\beta)$ (Lean~4, \texttt{thm09\_n2\_compact\_unitary\_epi}).
-  \item For $n=3$, the matrix size is $2\times 2$, so every entry belongs to the boundary $\{1,2\}$; hence $R_3\equiv 0$ and $\Delta_K=U_3\circ K_p\circ K_q\succeq 0$ immediately (with $U_3\succeq 0$ verified in Lean~4, \texttt{thm15\_U3\_psd}). Identity~\eqref{eq:Phi3-exact} follows by symmetrizing $-2\sum_{i<j}\frac{u_i u_j}{(u_i-u_j)^2}-2$ in $e_1=3a_1,e_2=3\overline{a_1},e_3=1$ (verified exactly in SymPy).
+  \item For $n=3$, the matrix size is $2\times 2$, so every entry belongs to the boundary $\{1,2\}$; hence $R_3\equiv 0$ and $\Delta_K=U_3\circ K_p\circ K_q\succeq 0$ immediately (with $U_3\succeq 0$ verified in Lean~4, \texttt{thm15\_U3\_psd}). To derive~\eqref{eq:Phi3-exact}, recall that for any cubic with elementary symmetric polynomials $e_1,e_2,e_3$, $\Disc(p)=e_1^2 e_2^2-4e_1^3 e_3-4e_2^3+18e_1 e_2 e_3-27e_3^2$ and $2\sum_{i<j}\frac{u_i u_j}{(u_i-u_j)^2}=\frac{2e_1^3 e_3+2e_2^3-18e_1 e_2 e_3+54e_3^2}{\Disc(p)}$. Substituting $e_1=3a_1$, $e_2=3\overline{a_1}$, $e_3=1$ gives $\Disc(p)=-27\big((1-|a_1|^2)^2-4|a_1^2-\overline{a_1}|^2\big)$ and $-2\sum_{i<j}\frac{u_i u_j}{(u_i-u_j)^2}-2 = \frac{2(a_1^3+\overline{a_1}^3-3|a_1|^2+1)}{(1-|a_1|^2)^2-4|a_1^2-\overline{a_1}|^2}-2 = \frac{6|a_1^2-\overline{a_1}|^2}{(1-|a_1|^2)^2-4|a_1^2-\overline{a_1}|^2}$, since $|a_1^2-\overline{a_1}|^2=|a_1|^4+|a_1|^2-a_1^3-\overline{a_1}^3$.
   \item For $n=4$, the matrix size is $3\times 3$, so by part~(1) every entry of $R_4(p,q)$ vanishes except $(2,2)$. From~\eqref{eq:Kp-formula} and~\eqref{eq:DeltaK-fac} with $m=l=2$, $K_p[2,2]=32(x_2-x_1)+4x_2=4(9x_2-8x_1)\ge 0$ (since $K_p\succeq 0$), and $\Delta_K[2,2]=32(x_2-x_1)(y_2-y_1)+4x_2 y_2$. Since $(U_4)_{22}=\frac{1}{24}$, expanding $24(\Delta_K[2,2]-\frac{1}{24}K_p[2,2]K_q[2,2])$ gives the exact polynomial identity~\eqref{eq:R4-exact} (verified constructively in Lean~4, \texttt{thm18\_n4\_residual\_nonneg}, alongside \texttt{thm17\_U4\_rank2\_psd} for $U_4\succeq 0$). Finally, multiplying~\eqref{eq:n4-sos} by $24$ and expanding with $\overline{u}_j=u_j^{-1}$ confirms~\eqref{eq:n4-sos} identically (verified zero-float in SymPy), proving $4x_1-3x_2\ge 0$ and $4y_1-3y_2\ge 0$, hence $R_4(p,q)_{22}\ge 0$ and $\Delta_K(p,q)\succeq 0$.
 \end{itemize}
 Applying Theorem~\ref{thm:bridge}(3) and Lemma~\ref{lem:contr-stam} completes the proof of~\eqref{eq:stam-234} for $n\in\{2,3,4\}$.
@@ -595,11 +621,11 @@ strictly positive by Maclaurin's inequality (since $u$ has distinct roots). Anal
 \label{fig:trichotomy-cr}
 \end{figure}
 
-\section{Exact Cayley Real-Stability of Unitary Finite Free Convolution}\label{sec:real-stability}
+\section{Exact Cayley Stability of Unitary Finite Free Convolution}\label{sec:real-stability}
 
-In the additive theory~\cite{GVSS2026}, real-stability and G\aa rding hyperbolicity of $\mathbb{E}_W[\det(\tau I - \diag(x) - W\diag(y)W^*)]$ supply the global mechanism behind Stam's inequality. We show that the unitary convolution $\boxt$ enjoys an exact $(2n+1)$-variable real-stability lift via the multiplicative Cayley transform, providing a direct bridge to the Borcea--Br\"and\'en stability framework~\cite{BorceaBranden2009}.
+In the additive theory~\cite{GVSS2026}, real-stability and G\aa rding hyperbolicity of $\mathbb{E}_W[\det(\tau I - \diag(x) - W\diag(y)W^*)]$ supply the global mechanism behind Stam's inequality. We record that the unitary convolution $\boxt$ admits an exact $(2n+1)$-variable $\Hp$-stable lift via the multiplicative Cayley transform, linking $\boxt$ directly to the Borcea--Br\"and\'en stability framework~\cite{BorceaBranden2009}.
 
-\begin{theorem}[Cayley Real-Stability of Unitary Finite Free Convolution — All $n\ge 2$]\label{thm:cayley-rs}
+\begin{theorem}[Cayley Stability of Unitary Finite Free Convolution — All $n\ge 2$]\label{thm:cayley-rs}
 Fix $n\ge 2$, base roots $u=(u_1,\dots,u_n)\in(S^1)^n$, $v=(v_1,\dots,v_n)\in(S^1)^n$, and any $w_0\in S^1$. For $(\tau,x,y)\in\C\times\C^n\times\C^n$, define the Cayley-perturbed polynomials
 \[
   p_x^{\mathrm{Cay}}(z) := \prod_{j=1}^n \Big(z\big(1-\tfrac{i}{2}x_j\big) - u_j\big(1+\tfrac{i}{2}x_j\big)\Big), \qquad
@@ -609,15 +635,21 @@ and define the $(2n+1)$-variable polynomial
 \begin{equation}\label{eq:H-tilde}
   \widetilde{H}(\tau, x, y) \;:=\; \big(1+\tfrac{i}{2}\tau\big)^n \cdot \big(p_x^{\mathrm{Cay}}\boxt q_y^{\mathrm{Cay}}\big)\!\left(w_0\,\frac{1-\tfrac{i}{2}\tau}{1+\tfrac{i}{2}\tau}\right).
 \end{equation}
-Then $\widetilde{H}(\tau,x,y)$ is \emph{real-stable}: it has no zeros whenever $\operatorname{Im}(\tau)>0$, $\operatorname{Im}(x_j)>0$, and $\operatorname{Im}(y_j)>0$ for all $1\le j\le n$. In particular, for any strictly positive velocity vectors $x,y\in\R_{>0}^n$ and any $z_0\in S^1$, the degree-$2n$ univariate polynomial $t\mapsto (p_{tx}^{\mathrm{Cay}}\boxt q_{ty}^{\mathrm{Cay}})(z_0)$ has all $2n$ roots real.
+Then:
+\begin{enumerate}[leftmargin=1.5em,itemsep=0.2em]
+  \item $\widetilde{H}(\tau,x,y)$ is \emph{$\Hp$-stable}: it has no zeros whenever $\operatorname{Im}(\tau)>0$, $\operatorname{Im}(x_j)>0$, and $\operatorname{Im}(y_j)>0$ for all $1\le j\le n$. Moreover, choosing any square root $\omega\in S^1$ of $(-1)^n \overline{a_n(p)}\,\overline{a_n(q)}\,w_0^{-n}$, the phase-normalized polynomial $\omega\,\widetilde{H}(\tau,x,y)$ has all real coefficients and is therefore \emph{real-stable} in the sense of~\cite{BorceaBranden2009}.
+  \item For any strictly positive velocity vectors $x,y\in\R_{>0}^n$ and any $z_0\in S^1$, the univariate polynomial $t\mapsto (p_{tx}^{\mathrm{Cay}}\boxt q_{ty}^{\mathrm{Cay}})(z_0)$ has degree at most $2n$ (and exact degree $2n$ whenever $(p\boxt q)(z_0)\neq 0$) with all roots real.
+\end{enumerate}
 \end{theorem}
 
 \begin{proof}
-Suppose $\operatorname{Im}(\tau)>0$, $\operatorname{Im}(x_j)>0$, and $\operatorname{Im}(y_j)>0$ for all $j$. Write $x_j=a_j+i b_j$ with $b_j>0$. Then
+\emph{(1)} Suppose $\operatorname{Im}(\tau)>0$, $\operatorname{Im}(x_j)>0$, and $\operatorname{Im}(y_j)>0$ for all $j$. Write $x_j=a_j+i b_j$ with $b_j>0$. Then
 \[
   \big|1+\tfrac{i}{2}x_j\big|^2 = \left(1-\tfrac{b_j}{2}\right)^2 + \frac{a_j^2}{4} \;<\; \left(1+\tfrac{b_j}{2}\right)^2 + \frac{a_j^2}{4} = \big|1-\tfrac{i}{2}x_j\big|^2
 \]
-(formalized in Lean~4, \texttt{thm20\_cayley\_strict\_contraction}), so $1-\frac{i}{2}x_j\neq 0$ and every root $u_j(x_j)=u_j\frac{1+\frac{i}{2}x_j}{1-\frac{i}{2}x_j}$ of $p_x^{\mathrm{Cay}}$ lies strictly inside the open unit disk $\D=\{|z|<1\}$. Identically, every root $v_j(y_j)$ of $q_y^{\mathrm{Cay}}$ lies in $\D$. By Szeg\H{o}'s Composition Theorem~\cite{Szego1922}, every root $w$ of $p_x^{\mathrm{Cay}}\boxt q_y^{\mathrm{Cay}}$ has the form $w=\alpha\beta$ with $\alpha,\beta\in\D$, hence $|w|<1$. Conversely, since $\operatorname{Im}(\tau)>0$, the same strict inequality gives $1+\frac{i}{2}\tau\neq 0$ and $\big|w_0\frac{1-\frac{i}{2}\tau}{1+\frac{i}{2}\tau}\big|>1$. Therefore $w_0\frac{1-\frac{i}{2}\tau}{1+\frac{i}{2}\tau}$ cannot be a root of $p_x^{\mathrm{Cay}}\boxt q_y^{\mathrm{Cay}}$, proving $\widetilde{H}(\tau,x,y)\neq 0$ on $\Hp^{2n+1}$. Specializing to $\tau=0$ and $(x,y)\mapsto(tx,ty)$ with $x,y\in\R_{>0}^n$ shows $(p_{tx}^{\mathrm{Cay}}\boxt q_{ty}^{\mathrm{Cay}})(z_0)\neq 0$ for $\operatorname{Im}(t)>0$, and by conjugation symmetry (mapping $\D$ to $\C\setminus\overline{\D}$) also for $\operatorname{Im}(t)<0$, so all $2n$ zeros in $t$ are real.
+(formalized over $\mathbb{Z}$ in Lean~4, \texttt{thm20\_cayley\_strict\_contraction}), so $1-\frac{i}{2}x_j\neq 0$ and every root $u_j(x_j)=u_j\frac{1+\frac{i}{2}x_j}{1-\frac{i}{2}x_j}$ of $p_x^{\mathrm{Cay}}$ lies strictly inside the open unit disk $\D=\{|z|<1\}$. Identically, every root $v_j(y_j)$ of $q_y^{\mathrm{Cay}}$ lies in $\D$. By Szeg\H{o}'s Composition Theorem~\cite{Szego1922}, every root $w$ of $p_x^{\mathrm{Cay}}\boxt q_y^{\mathrm{Cay}}$ has the form $w=\alpha\beta$ with $\alpha,\beta\in\D$, hence $|w|<1$. Conversely, since $\operatorname{Im}(\tau)>0$, the same strict inequality gives $1+\frac{i}{2}\tau\neq 0$ and $\big|w_0\frac{1-\frac{i}{2}\tau}{1+\frac{i}{2}\tau}\big|>1$. Therefore $\widetilde{H}(\tau,x,y)\neq 0$ on $\Hp^{2n+1}$. For real $(\tau,x,y)$, $p_x^{\mathrm{Cay}}$ and $q_y^{\mathrm{Cay}}$ are self-inversive with constant terms $(-1)^n a_n(p)\prod_j(1+\frac{i}{2}x_j)$ and $(-1)^n a_n(q)\prod_j(1+\frac{i}{2}y_j)$, so conjugating~\eqref{eq:H-tilde} gives $\overline{\widetilde{H}(\tau,x,y)}=(-1)^n\overline{a_n(p)}\,\overline{a_n(q)}\,w_0^{-n}\widetilde{H}(\tau,x,y)$; hence $\omega\,\widetilde{H}(\tau,x,y)$ is real-valued on $\R^{2n+1}$ and thus has real coefficients.
+
+\emph{(2)} Specializing to $\tau=0$ and $(x,y)\mapsto(tx,ty)$ with $x,y\in\R_{>0}^n$ shows $(p_{tx}^{\mathrm{Cay}}\boxt q_{ty}^{\mathrm{Cay}})(z_0)\neq 0$ for $\operatorname{Im}(t)>0$, and by conjugation symmetry (mapping $\D$ to $\C\setminus\overline{\D}$) also for $\operatorname{Im}(t)<0$, so all roots in $t$ are real. Extracting the $t^{2n}$ coefficient from $p_{tx}^{\mathrm{Cay}}(z)=(-\frac{i}{2}t)^n(\prod_j x_j)\prod_j(z+u_j)+O(t^{n-1}) = (\frac{i}{2}t)^n(\prod_j x_j)p(-z)+O(t^{n-1})$ yields the leading $t^{2n}$ coefficient $(-\frac{1}{4})^n(\prod_j x_j)(\prod_j y_j)\,(p(-z)\boxt q(-z))|_{z=z_0} = (-\frac{1}{4})^n(\prod_j x_j)(\prod_j y_j)\,(p\boxt q)(z_0)$, which is nonzero if and only if $(p\boxt q)(z_0)\neq 0$.
 \end{proof}
 
 \begin{figure}[t]
@@ -669,13 +701,14 @@ To eliminate floating-point illusions and guarantee airtight reproducibility, ev
 \toprule
 \textbf{Artifact / Module} & \textbf{Scope Verified} & \textbf{Audit Status} \\
 \midrule
-{\scriptsize\nolinkurl{lean/UnitaryMultiplicativeFiniteFree.lean}} & 20 standalone theorems (algebra of Thms.~\ref{thm:debruijn}--\ref{thm:cayley-rs}) & Lean~4.36.0, {\scriptsize\texttt{-DwarningAsError=true}} \\
+{\scriptsize\nolinkurl{lean/UnitaryMultiplicativeFiniteFree.lean}} & 20 standalone $\mathbb{Z}$-algebraic reductions (Thms.~\ref{thm:debruijn}--\ref{thm:cayley-rs}) & Lean~4.36.0, {\scriptsize\texttt{-DwarningAsError=true}} \\
 {\scriptsize\nolinkurl{lean/AuditAxioms.lean}} & Axiom audit across all 20 theorems & 0 \texttt{sorryAx}, 0 \texttt{Classical.choice} \\
-{\scriptsize\nolinkurl{scripts/verify_unitary_mult_finite_free.py}} & Zero-float SymPy/$\mathbb{Q}[i]$ symbolic certificates & {\scriptsize\texttt{ZERO\_FLOAT\_AST\_CLEAN}} \\
+{\scriptsize\nolinkurl{scripts/verify_unitary_mult_finite_free.py}} & Zero-float SymPy/$\mathbb{Q}[i]$ symbolic certificates ($n\le 7$, SOS) & {\scriptsize\texttt{ZERO\_FLOAT\_AST\_CLEAN}} \\
 {\scriptsize\nolinkurl{tests/test_unitary_mult_finite_free.py}} & Automated regression test suite & 5/5 \texttt{pytest} PASS \\
+{\scriptsize\nolinkurl{scripts/adversarial_open_problems.py}} & Seeded Nelder--Mead \& 50-digit \texttt{mpmath} checks (Sec.~\ref{sec:open}) & Archived in \texttt{data/} \\
 \bottomrule
 \end{tabular}
-\caption{Machine verification summary. In Lean~4.36.0, 1 theorem uses only \texttt{[propext]} and 19 use \texttt{[propext, Quot.sound]} (exact log in \texttt{data/lean\_axioms\_audit.txt}). The zero-float certificate \texttt{data/verification\_certificate.json} has deterministic SHA-256 \texttt{be0de1b3784a0d0c72045ab5b2ad4835fac51cbebbc21e5a6054b54851838fdc}.}
+\caption{Machine verification summary. Lean~4.36.0 covers the elementary integer/algebraic identities and inequalities (1 theorem uses only \texttt{[propext]}, 19 use \texttt{[propext, Quot.sound]}; exact log in \texttt{data/lean\_axioms\_audit.txt}), while SymPy verifies symbolic polynomial/matrix identities ($n\le 7$), the degree-4 SOS identity, and exact $\mathbb{Q}[i]$/rational witnesses (\texttt{data/verification\_certificate.json}, SHA-256 \texttt{be0de1b3784a0d0c72045ab5b2ad4835fac51cbebbc21e5a6054b54851838fdc}). Analytic steps are proved in the text.}
 \label{tab:verif}
 \end{table}
 
@@ -686,15 +719,15 @@ Specifically, the zero-float SymPy suite verifies: (i) the universal triplet ide
 Our results and extensive adversarial numerical experiments leave three sharp, high-impact open problems for the finite free probability and polynomial stability communities.
 
 \begin{openproblem}[General-Degree Schur--Cohn Superadditivity and Infinitesimal Unitary Lidskii Majorization for $n\ge 5$]\label{op:n5}
-Prove that for all $n\ge 5$ and all $p,q\in\PTs$, the $(n-3)\times(n-3)$ interior block of the residual $R_n(p,q)=\Delta_K(p,q)-U_n\circ K_p\circ K_q$ in~\eqref{eq:Rn-def} is positive semidefinite (hence $\Delta_K(p,q)\succeq 0$ and Unitary Finite Free Stam~\eqref{eq:unit-stam} holds for all $n\ge 2$). More strongly, adversarial Nelder--Mead optimization ($25$ restarts at $n=3,4$, $300$ random trials up to $n=6$) shows zero violation (max discrepancy $\le 1.5\times 10^{-14}$) of the \emph{Infinitesimal Unitary Lidskii Majorization}
+Prove that for all $n\ge 5$ and all $p,q\in\PTs$, the $(n-3)\times(n-3)$ interior block of the residual $R_n(p,q)=\Delta_K(p,q)-U_n\circ K_p\circ K_q$ in~\eqref{eq:Rn-def} is positive semidefinite (hence $\Delta_K(p,q)\succeq 0$ and Unitary Finite Free Stam~\eqref{eq:unit-stam} holds for all $n\ge 2$). More strongly, for vectors $x,y\in\R^n$ let $x\boxp y\in\R^n$ denote the vector of roots of the additive finite free convolution $p_x\boxp p_y$ (where $p_x(z):=\prod_{j=1}^n(z-x_j)$). Seeded Nelder--Mead optimization (\texttt{scripts/adversarial\_open\_problems.py}, seed \texttt{777}, $15$ restarts per degree on $[-\pi,\pi]^{2n}$ with normalized $x,y\in\mathbf{1}^\perp$) shows zero violation (max discrepancy $\le 4.7\times 10^{-15}$ at $n=3,4$) of the \emph{Infinitesimal Unitary Lidskii Majorization}
 \begin{equation}\label{eq:unit-lidskii}
-  J_\theta x + J_\phi y \;\prec\; x \boxp y \qquad \forall\, p,q\in\PTs,\;\; \forall\, x,y\in\R^n,
+  J_\theta x + J_\phi y \;\prec\; x \boxp y \qquad \forall\, p,q\in\PTs,\;\; \forall\, x,y\in\R^n.
 \end{equation}
-which immediately implies $P(J_\theta J_\theta^\top+J_\phi J_\phi^\top)P\preceq P$ by Schur-convexity of $\|\cdot\|_2^2$ on $\mathbf{1}^\perp$. Can~\eqref{eq:unit-lidskii} be proved for all $n\ge 2$ from Cayley real-stability (Theorem~\ref{thm:cayley-rs}) or iterated Schur--Cohn complements?
+For $x,y\in\mathbf{1}^\perp$, additive variance conservation under $\boxp$ gives $\|x\boxp y\|_2^2=\|x\|_2^2+\|y\|_2^2$, so~\eqref{eq:unit-lidskii} implies $\|J_\theta x + J_\phi y\|_2^2\le\|x\|_2^2+\|y\|_2^2$ by Schur-convexity of $v\mapsto\|v\|_2^2$, which by operator-norm duality of $\begin{pmatrix}J_\theta & J_\phi\end{pmatrix}$ is equivalent to $P(J_\theta J_\theta^\top+J_\phi J_\phi^\top)P\preceq P$. Can~\eqref{eq:unit-lidskii} be proved for all $n\ge 2$ from Cayley stability (Theorem~\ref{thm:cayley-rs}) or iterated Schur--Cohn complements?
 \end{openproblem}
 
 \begin{openproblem}[Multiplicative Finite Free Stam on $\PP$ Without Jacobian Contraction ($n\ge 3$)]\label{op:mult-stam}
-By Theorem~\ref{thm:nogo}(1), unweighted Jacobian contraction $P(J_y J_y^\top+J_z J_z^\top)P\preceq P$ fails on \emph{every} non-degenerate pair in $\PP\times\PP$. Yet for $n=2$, $\Psi_2^{\boxtimes}$ satisfies the exact super-additive Stam identity~\eqref{eq:n2-mult-stam}, and 50-digit \texttt{mpmath} adversarial optimization for $n\in\{3,4,5\}$ reveals zero violations of
+By Theorem~\ref{thm:nogo}(1), unweighted Jacobian contraction $P(J_y J_y^\top+J_z J_z^\top)P\preceq P$ fails on \emph{every} non-degenerate pair in $\PP\times\PP$. Yet for $n=2$, $\Psi_2^{\boxtimes}$ satisfies the exact super-additive Stam identity~\eqref{eq:n2-mult-stam}, and seeded 50-digit \texttt{mpmath} adversarial optimization (\texttt{scripts/adversarial\_open\_problems.py}, seed \texttt{123}, log-root gaps $e^x$ with $x\in[-2.5,2.5]^{2(n-1)}$) yields strictly positive minima ($\ge 3.9\times 10^{-6}$ across $n\in\{3,4,5\}$) for
 \begin{equation}\label{eq:mult-stam-conj}
   \frac{1}{\PsiM(p\boxm q)} \;\ge\; \frac{1}{\PsiM(p)} + \frac{1}{\PsiM(q)} \qquad \forall\, p,q\in\PPs.
 \end{equation}
@@ -702,7 +735,7 @@ Find a proof (or high-degree counterexample) of~\eqref{eq:mult-stam-conj} for $n
 \end{openproblem}
 
 \begin{openproblem}[The Compact Unitary Finite Free Entropy Power Inequality (CU-EPI)]\label{op:cu-epi}
-Define the normalized unitary entropy power $E_n^{\T}(p):=\exp\!\big(\frac{4}{n(n-1)}(\chiT(p)-\frac{n}{2}\log n)\big)=\big(|\Disc(p)|/n^n\big)^{\frac{2}{n(n-1)}}\in(0,1]$. At $n=2$, Theorem~\ref{thm:unitary-stam}(2) establishes exact equality $1-E_2^{\T}(p\boxtimes_2^{\T} q)=(1-E_2^{\T}(p))(1-E_2^{\T}(q))$, and adversarial optimization at $n\in\{3,4,5\}$ yields zero violation ($\min\text{gap}\ge -3.4\times 10^{-16}$) of the \emph{Compact Unitary Finite Free EPI}
+Define the normalized unitary entropy power $E_n^{\T}(p):=\exp\!\big(\frac{4}{n(n-1)}(\chiT(p)-\frac{n}{2}\log n)\big)=\big(|\Disc(p)|/n^n\big)^{\frac{2}{n(n-1)}}\in(0,1]$. At $n=2$, Theorem~\ref{thm:unitary-stam}(2) establishes exact equality $1-E_2^{\T}(p\boxtimes_2^{\T} q)=(1-E_2^{\T}(p))(1-E_2^{\T}(q))$, and seeded adversarial optimization (\texttt{scripts/adversarial\_open\_problems.py}, seed \texttt{99}, $18$ uniform/near-equidistant/clustered restarts at $n\in\{3,4,5\}$) yields zero material violation ($\min\text{gap}\ge -2.9\times 10^{-11}$) of the \emph{Compact Unitary Finite Free EPI}
 \begin{equation}\label{eq:cu-epi}
 \begin{aligned}
   1 - E_n^{\T}(p\boxt q) &\;\le\; \big(1 - E_n^{\T}(p)\big)\big(1 - E_n^{\T}(q)\big) \\
@@ -736,8 +769,7 @@ arXiv:2602.15822 [math.PR], February 2026.
 
 \bibitem{Gribinski2024}
 A.~Gribinski,
-\emph{The finite free entropy power inequality},
-arXiv preprint (2024).
+\emph{Finite free entropy power conjecture} (as formulated and resolved in~\cite{GVSS2026}), 2024.
 
 \bibitem{HallHo2022}
 B.~C.~Hall and C.-W.~Ho,
@@ -776,8 +808,7 @@ J.~Reine Angew.\ Math.\ \textbf{140} (1911), 1--28.
 
 \bibitem{Shlyakhtenko2024}
 D.~Shlyakhtenko,
-\emph{Finite free entropy and Fisher information},
-private communication / conjecture resolved in~\cite{GVSS2026}.
+\emph{Finite free Fisher information and Stam conjectures} (as formulated and resolved in~\cite{GVSS2026}), 2024.
 
 \bibitem{Szego1922}
 G.~Szeg\H{o},
