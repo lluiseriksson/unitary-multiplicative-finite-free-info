@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Unitary and Multiplicative Finite Free Information Theory: Heat Semigroups, Calogero-Moser Fisher Information, Schur-Cohn Superadditivity, and Exact Unitary Stam & Cramér-Rao Inequalities"
+authors:
+  - family-names: "Eriksson"
+    given-names: "Lluis"
+    affiliation: "Independent Researcher, Östersund, Sweden"
+version: "1.0.0"
+date-released: "2026-12-02"
+license: "MIT"
+repository-code: "https://github.com/lluiseriksson/unitary-multiplicative-finite-free-info"
